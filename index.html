@@ -1,18 +1,255 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Закрывающий тег — мой путь в вёрстке</title>
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/animations.css">
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header block">
+      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main>
+      <ul class="cards">
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">Нулевой спринт: Подготовка к работе</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--prepare" src="images/card-1.png" alt="Пиксельный фудтрак на фоне фиолетового ночного пейзажа" width="576" height="576">
+            <span class="card__label">Любопытство</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+            <p class="card__text">Я начинал курс с любопытством: хотел понять, как из пустой страницы получается настоящий сайт.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--doubt" src="images/card-2.png" alt="Пиксельный фудтрак в коричневых сумерках" width="576" height="576" loading="lazy">
+            <span class="card__label">Сомнение</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это нормально: вы только знакомитесь с вёрсткой, и даже простые вещи могут казаться сложными.</p>
+            <p class="card__text">Страх чистого листа был знаком и мне: я долго думал, с чего начать, пока не написал первый тег.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">1 спринт: А если не получится?</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--anxiety" src="images/card-3.png" alt="Пиксельный фудтрак в ярких розово-фиолетовых тонах" width="576" height="576" loading="lazy">
+            <span class="card__label">Тревога</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.</p>
+            <p class="card__text">После первого проекта я радовался, но боялся, что дальше будет сложнее. Так и случилось, и это нормально.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--perfectionism" src="images/card-4.png" alt="Пиксельный фудтрак на сине-зелёном фоне ночного леса" width="576" height="576" loading="lazy">
+            <span class="card__label">Перфекционизм</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">На этом этапе вы уже достаточно разобрались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.</p>
+            <p class="card__text">Я пытался довести каждый пиксель до идеала и понял, что готовая работа лучше идеальной, но неоконченной.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">3 спринт: Что-то пошло не так</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--confusion" src="images/card-5.png" alt="Пиксельный фудтрак среди зелёных деревьев" width="576" height="576" loading="lazy">
+            <span class="card__label">Растерянность</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Макет не сходится, элементы разъезжаются, а ошибка прячется где-то в сотнях строк кода. Именно здесь многие начинают сомневаться, что вёрстка — это для них.</p>
+            <p class="card__text">Помню вечер, когда один незакрытый тег сломал всю страницу. Искал его два часа, но, когда нашёл, почувствовал, что стал внимательнее.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">4 спринт: Кажется, получается</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--excitement" src="images/card-6.png" alt="Пиксельный фудтрак на фоне оранжевого заката" width="576" height="576" loading="lazy">
+            <span class="card__label">Азарт</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Сетка наконец-то слушается, flex и grid перестали быть магией. Появляется азарт: хочется переделать старые работы и сделать их лучше.</p>
+            <p class="card__text">Адаптив перестал пугать: теперь я сначала смотрю на макет целиком и только потом пишу первую строку.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">5 спринт: Дедлайн близко</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--fatigue" src="images/card-7.png" alt="Пиксельный фудтрак под серым дождливым небом" width="576" height="576" loading="lazy">
+            <span class="card__label">Усталость</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Накопилась усталость, а задач всё ещё много. Важно не бросить и научиться распределять силы, чтобы дойти до финала.</p>
+            <p class="card__text">Я научился делить большую задачу на маленькие шаги и отмечать каждый выполненный — так двигаться легче.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      <li class="cards__item">
+        <article class="card">
+          <h2 class="card__title">Финал: Закрывающий тег</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--pride" src="images/card-8.png" alt="Пиксельный фудтрак на фоне яркого рассвета" width="576" height="576" loading="lazy">
+            <span class="card__label">Гордость</span>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Путь не закончен, но сейчас самое время оглянуться назад и увидеть, как много вы уже умеете.</p>
+            <p class="card__text">Я горжусь тем, что дошёл до этого проекта. Впереди ещё много нового, и я готов продолжать.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+          <svg class="like-icon" viewBox="-2 -2 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <g class="heart">
+              <path class="main-body" fill="transparent" d="M1 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1z" />
+              <path class="core" fill="transparent" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1z" />
+              <path class="contour" fill="var(--contour-color)" d="M1 0h1v1h-1zM2 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+            </g>
+            <path class="sparks" fill="var(--animation-fill-color)" d="M3 -2h1v1h-1zM-1 -1h1v1h-1zM8 1h1v1h-1zM8 7h1v1h-1zM-1 9h1v1h-1zM4 10h1v1h-1z" />
+          </svg>
+            </button>
+            <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </li>
+      </ul>
+    </main>
+    <footer class="footer">
+      <section class="footer__text block">
+        <h2 class="visually-hidden">Что дальше</h2>
+        <p>Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть цель.</p>
+      </section>
+      <button class="button footer__save" type="button" id="save-button">
+        <span class="button__text">
+          <svg class="button__icon" aria-hidden="true"><use href="svg/sprite.svg#icon-floppy"></use></svg>
+          Сохранить на память
+        </span>
+      </button>
+    </footer>
+    <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
+      <form class="dialog__form" method="dialog">
+        <svg class="dialog__icon" aria-hidden="true"><use href="svg/sprite.svg#icon-floppy"></use></svg>
+        <p class="dialog__text" id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+        <button class="button dialog__button" value="ok"><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
